@@ -1,0 +1,18 @@
+{
+  "name": "JARVIS AI Studio",
+  "short_name": "JARVIS",
+  "description": "Asistente personal y creador de aplicaciones",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071323",
+  "theme_color": "#071323",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
